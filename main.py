@@ -6,6 +6,15 @@ from google.genai import types
 
 
 def main():
+    
+    """parser = argparse.ArgumentParser(description="Directory")
+    parser.add_argument("directory", type=str, help="Directory")
+    args = parser.parse_args()
+    argslist = args.directory.split(" ")
+
+    print(get_files_info.get_files_info(argslist[0], argslist[1]))"""
+
+    
     parser = argparse.ArgumentParser(description="Chatbot")
     parser.add_argument("user_prompt", type=str, help="User prompt")
     parser.add_argument("--verbose", action="store_true", help="Enable verbose output")
@@ -37,7 +46,6 @@ def main():
             raise RuntimeError("failed API request")
     
     print(response.text)
-
 
 
 if __name__ == "__main__":
